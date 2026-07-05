@@ -1,0 +1,8 @@
+# Local machine config — copy .mcp.json.example to .mcp.json and adjust paths
+.mcp.json
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/

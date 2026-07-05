@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "quant-mcp": {
+      "command": "mcp",
+      "args": ["run", "server.py"],
+      "cwd": "/absolute/path/to/blueprint_mcp"
+    }
+  }
+}

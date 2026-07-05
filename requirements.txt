@@ -1,0 +1,14 @@
+mcp[cli]
+yfinance
+requests
+beautifulsoup4
+pydantic
+numpy
+scipy
+statsmodels
+matplotlib
+feedparser
+praw
+vaderSentiment
+# Optional, Windows-only: Excel bridge for the ForecastX cross-validation stub
+# xlwings

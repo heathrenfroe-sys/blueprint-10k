@@ -1,0 +1,169 @@
+{
+  "ticker": "MSFT",
+  "lookback_days": 90,
+  "fetched_at": "2026-04-30T16:00:00Z",
+  "sources_used": [
+    "yfinance",
+    "edgar_8k",
+    "google_rss"
+  ],
+  "sources_attempted": [
+    "alphavantage",
+    "finnhub",
+    "yfinance",
+    "edgar_8k",
+    "google_rss",
+    "reddit"
+  ],
+  "article_count": 8,
+  "overall_sentiment_score": 0.08,
+  "sentiment_label": "neutral",
+  "items": [
+    {
+      "title": "Microsoft Q3 earnings: Two reasons why the tech stock is falling",
+      "url": "https://finance.yahoo.com/video/microsoft-q3-earnings-two-reasons-153000711.html",
+      "published_at": "2026-04-30T15:30:00Z",
+      "source": "Yahoo Finance Video",
+      "category": "CATALYST",
+      "impact": "HIGH",
+      "fact_or_opinion": "MIXED",
+      "summary": "Yahoo Finance video segment analyzing Microsoft Q3 FY2026 earnings results and identifying two specific factors causing the stock to decline despite the report \u2014 paywall/video \u2014 headline only.",
+      "why_it_matters": "Post-earnings sell-offs on strong results often signal investor concern about guidance or valuation, directly affecting near-term price action.",
+      "ten_k_cross_reference": "Item 1A: Risks related to cloud revenue growth meeting market expectations; investor reaction to guidance",
+      "weight": 1,
+      "vader_score": -0.1531
+    },
+    {
+      "title": "Microsoft expects to spend nearly $200B in 2026, driven by AI",
+      "url": "https://finance.yahoo.com/video/microsoft-expects-to-spend-nearly-200b-in-2026-driven-by-ai-140000902.html",
+      "published_at": "2026-04-30T14:00:00Z",
+      "source": "Yahoo Finance Video",
+      "category": "CATALYST",
+      "impact": "HIGH",
+      "fact_or_opinion": "FACT",
+      "summary": "Microsoft confirmed full-year 2026 capital expenditure guidance of approximately $200 billion, the vast majority directed toward AI infrastructure and data center buildout \u2014 paywall/video \u2014 headline only.",
+      "why_it_matters": "A $200B capex commitment is one of the largest single-year investment programs in corporate history, signaling management conviction in AI monetization but pressuring near-term free cash flow and margins.",
+      "ten_k_cross_reference": "Item 1A: Risks related to significant capital investment in cloud and AI infrastructure; FCF compression",
+      "weight": 1,
+      "vader_score": 0
+    },
+    {
+      "title": "Microsoft's AI Growth Signals Big Upside Ahead",
+      "url": "https://247wallst.com/investing/2026/04/30/microsofts-ai-growth-signals-big-upside-ahead/",
+      "published_at": "2026-05-01T01:40:00Z",
+      "source": "24/7 Wall St.",
+      "category": "CATALYST",
+      "impact": "MEDIUM",
+      "fact_or_opinion": "OPINION",
+      "summary": "Analyst commentary from 24/7 Wall St. interpreting Microsoft Q3 AI-related revenue growth metrics as a leading indicator of significant future earnings upside \u2014 paywall \u2014 headline only.",
+      "why_it_matters": "Bullish AI growth narrative from financial media helps sustain institutional interest and supports premium valuation multiples for MSFT.",
+      "ten_k_cross_reference": "Item 1A: Competition in AI and cloud services; ability to monetize AI investments",
+      "weight": 1,
+      "vader_score": 0.3818
+    },
+    {
+      "title": "The Incredible Number Hiding in Microsoft's Earnings Report",
+      "url": "https://247wallst.com/investing/2026/04/30/the-incredible-number-hiding-in-microsofts-earnings-report/",
+      "published_at": "2026-05-01T01:19:20Z",
+      "source": "24/7 Wall St.",
+      "category": "CATALYST",
+      "impact": "MEDIUM",
+      "fact_or_opinion": "MIXED",
+      "summary": "24/7 Wall St. highlights a standout financial metric embedded in Microsoft Q3 FY2026 results that is not immediately visible in headline numbers \u2014 paywall \u2014 headline only.",
+      "why_it_matters": "Hidden earnings quality metrics (e.g., RPO, backlog, AI attach rates) can be leading indicators of durable revenue growth underappreciated by consensus.",
+      "ten_k_cross_reference": "Item 7: MD&A discussion of Intelligent Cloud and Productivity segments",
+      "weight": 1,
+      "vader_score": -0.2228
+    },
+    {
+      "title": "Bank of America resets Microsoft stock forecast after earnings",
+      "url": "https://www.thestreet.com/investing/stocks/bank-of-america-reiterates-buy-rating-microsoft-stock-after-earnings",
+      "published_at": "2026-05-01T01:03:00Z",
+      "source": "TheStreet",
+      "category": "SENTIMENT",
+      "impact": "MEDIUM",
+      "fact_or_opinion": "FACT",
+      "summary": "Bank of America Securities reiterated its Buy rating on Microsoft and revised its price target following Q3 FY2026 earnings \u2014 paywall \u2014 headline only.",
+      "why_it_matters": "A Buy reiteration with a price target reset from a bulge-bracket firm post-earnings reinforces institutional confidence and can serve as a price floor catalyst.",
+      "ten_k_cross_reference": null,
+      "weight": 1,
+      "vader_score": 0
+    },
+    {
+      "title": "8-K: MSFT (2026-04-29)",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191457/0001193125-26-191457-index.htm",
+      "published_at": "2026-04-29T00:00:00Z",
+      "source": "SEC EDGAR",
+      "category": "CATALYST",
+      "impact": "HIGH",
+      "fact_or_opinion": "FACT",
+      "summary": "Microsoft filed an 8-K with the SEC on April 29, 2026 \u2014 consistent with a quarterly earnings release filing covering Q3 FY2026 results and forward guidance disclosure.",
+      "why_it_matters": "8-K earnings filings are the most authoritative source of quarterly results, guidance, and any material events disclosed simultaneously with or after earnings call.",
+      "ten_k_cross_reference": "Item 7: Financial results and MD&A \u2014 Q3 FY2026 actual results vs. annual plan",
+      "weight": 1,
+      "vader_score": 0
+    },
+    {
+      "title": "Nvidia stock slips as investors weigh rising competition from Google and Amazon",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-investors-weigh-rising-competition-from-google-and-amazon-151839041.html",
+      "published_at": "2026-04-30T15:18:39Z",
+      "source": "Yahoo Finance",
+      "category": "MACRO",
+      "impact": "MEDIUM",
+      "fact_or_opinion": "MIXED",
+      "summary": "Coverage of Nvidia's stock weakness tied to rising AI chip competition from Google (TPU) and Amazon (Trainium), which indirectly affects Microsoft's Azure AI infrastructure cost structure and Copilot deployment economics \u2014 paywall \u2014 headline only.",
+      "why_it_matters": "Hyperscaler competition in custom AI silicon could reduce MSFT's dependency on Nvidia GPUs and lower long-term Azure AI infrastructure costs, a potential margin tailwind.",
+      "ten_k_cross_reference": "Item 1A: Risks from third-party hardware dependencies for cloud AI services",
+      "weight": 1,
+      "vader_score": 0.1779
+    },
+    {
+      "title": "Nvidia has powered one-third of the Magnificent 7's bull market gains: Chart of the Day",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-has-powered-one-third-of-the-magnificent-7s-bull-market-gains-chart-of-the-day-110000790.html",
+      "published_at": "2026-04-30T11:00:00Z",
+      "source": "Yahoo Finance",
+      "category": "MACRO",
+      "impact": "LOW",
+      "fact_or_opinion": "OPINION",
+      "summary": "Chart analysis showing Nvidia's outsized contribution to Magnificent 7 index gains; contextualizes the concentration risk in mega-cap tech including Microsoft \u2014 paywall \u2014 headline only.",
+      "why_it_matters": "Concentration risk in Mag-7 means any rotation out of mega-cap AI names affects MSFT price action regardless of fundamentals.",
+      "ten_k_cross_reference": "Item 1A: Broad market risks and investor concentration in technology sector",
+      "weight": 1,
+      "vader_score": 0
+    }
+  ],
+  "dated_events": [
+    {
+      "event": "Microsoft Q3 FY2026 Earnings Release (8-K filed 2026-04-29)",
+      "date": "2026-04-29",
+      "type": "earnings"
+    },
+    {
+      "event": "Bank of America price target reset post Q3 earnings",
+      "date": "2026-04-30",
+      "type": "other"
+    },
+    {
+      "event": "Microsoft $200B FY2026 capex guidance confirmed",
+      "date": "2026-04-30",
+      "type": "other"
+    },
+    {
+      "event": "Microsoft Q4 FY2026 Earnings (estimated, typically late July)",
+      "date": "2026-07-29",
+      "type": "earnings"
+    },
+    {
+      "event": "Microsoft ex-dividend date (estimated Q3 2026, typically mid-August)",
+      "date": "2026-08-14",
+      "type": "ex_div"
+    }
+  ],
+  "data_gaps": [
+    "alphavantage (no API key)",
+    "finnhub (no API key)",
+    "reddit (no API key)",
+    "google_rss (articles retrieved but body content unavailable \u2014 file size exceeded token limit; titles/URLs captured only)"
+  ],
+  "reasoning_summary": "Overall sentiment is scored neutral (composite +0.08) after recency-weighted averaging of VADER scores across 8 confirmed MSFT-relevant articles. A sentiment override was applied to 'The Incredible Number Hiding in Microsoft's Earnings Report' \u2014 VADER read slightly negative (-0.22) due to 'hiding' framing, but the editorial context from 24/7 Wall St. is clearly bullish enthusiasm about a standout metric, reclassified MIXED. The dominant story is Q3 FY2026 earnings (8-K confirmed April 29) with the stock falling post-release \u2014 likely on capex scale ($200B guidance) compressing near-term FCF expectations \u2014 while BofA's Buy reiteration and AI growth signals provide structural support. The $200B capex figure is the single most material cross-reference to 10-K Item 1A infrastructure investment risk."
+}
